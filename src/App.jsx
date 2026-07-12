@@ -277,7 +277,7 @@ const App = () => {
                 </svg>
               </a>
               <a
-                href="https://maps.app.goo.gl/mSm4RrRACFuEDN4B6"
+                href="https://maps.app.goo.gl/Kyz3WtkkFYnkKt9f8"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Xem bản đồ"
